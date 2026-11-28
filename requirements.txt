@@ -1,0 +1,2 @@
+flask>=3.0
+waitress>=3.0     # production WSGI server (optional; falls back to Flask's server)
